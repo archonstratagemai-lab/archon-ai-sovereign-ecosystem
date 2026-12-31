@@ -14,12 +14,14 @@ No production path ends at a third party's credits, caps, free tiers, or terms. 
 
 | Component | What it is | Status |
 |---|---|---|
-| AI Training Mentor | 8 modules + Picker Hub: video-led lessons, mentor narration with captions, virtual training chamber, working simulators, active recall, Socratic debugging, offline exports | Built, probe-verified, phone proof in progress |
+| [AI Training Mentor](https://github.com/archonstratagemai-lab/ai-training-mentor) | 8 modules + Picker Hub: video-led lessons, mentor narration with captions, virtual training chamber, working simulators, active recall, Socratic debugging, offline exports | Built, probe-verified, phone proof in progress |
 | ONYX GODMODE | Offline assistant app with guided SAGE mastery walkthrough and voice readout | v1.0 UI phone-proven; newer builds phone proof owed |
-| DAO Ecosystem Infrastructure | 13-module command system: governance, decision rights, Proof Ledger, approval queue, audit log | Built, probe-verified, devnet/paper only |
+| [DAO Ecosystem Infrastructure](https://github.com/archonstratagemai-lab/dao-ecosystem-infrastructure) | 13-module command system: governance, decision rights, Proof Ledger, approval queue, audit log | Built, probe-verified, devnet/paper only |
 | Sovereign AI Ecosystem Inventory | 20 systems and 11 AI components mapped with approval gates, risk register, backup/exit procedures | Delivered as internal inventory; summarized here |
 | Noir Vault Token ($NVT) | Solana Anchor token program on devnet, Squads multisig handover, mint authority revoked | Public code: [noir-vault-token](https://github.com/archonstratagemai-lab/noir-vault-token) |
 | Pocket Audit | Local-first audit tool | Public code: [pocket-audit](https://github.com/archonstratagemai-lab/pocket-audit) |
+
+Also public: [archon-tiktok-performance-dashboard](https://github.com/archonstratagemai-lab/archon-tiktok-performance-dashboard) — manual-entry content analytics and funnel tracking.
 
 More component repositories will be linked here only after each passes secret/PII/asset cleaning and owner approval. No dead links, no claimed launches.
 
