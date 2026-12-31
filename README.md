@@ -16,7 +16,7 @@ No production path ends at a third party's credits, caps, free tiers, or terms. 
 |---|---|---|
 | [AI Training Mentor](https://github.com/archonstratagemai-lab/ai-training-mentor) | 8 modules + Picker Hub: video-led lessons, mentor narration with captions, virtual training chamber, working simulators, active recall, Socratic debugging, offline exports | Built, probe-verified, phone proof in progress |
 | ONYX GODMODE | Offline assistant app with guided SAGE mastery walkthrough and voice readout | v1.0 UI phone-proven; newer builds phone proof owed |
-| [DAO Ecosystem Infrastructure](https://github.com/archonstratagemai-lab/dao-ecosystem-infrastructure) | 13-module command system: governance, decision rights, Proof Ledger, approval queue, audit log | Built, probe-verified, devnet/paper only |
+| [DAO Ecosystem Infrastructure](https://github.com/archonstratagemsyndicate/dao-ecosystem-infrastructure) | 13-module command system: governance, decision rights, Proof Ledger, approval queue, audit log | Built, probe-verified, devnet/paper only |
 | Sovereign AI Ecosystem Inventory | 20 systems and 11 AI components mapped with approval gates, risk register, backup/exit procedures | Delivered as internal inventory; summarized here |
 | Noir Vault Token ($NVT) | Solana Anchor token program on devnet, Squads multisig handover, mint authority revoked | Public code: [noir-vault-token](https://github.com/archonstratagemai-lab/noir-vault-token) |
 | Pocket Audit | Local-first audit tool | Public code: [pocket-audit](https://github.com/archonstratagemai-lab/pocket-audit) |
